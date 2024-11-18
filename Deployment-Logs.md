@@ -1,4 +1,4 @@
-# 18 Nov. 2024 Deployment logs
+# 18 Nov. 2024
 ## Base Sepolia
 ```
 == Logs ==
