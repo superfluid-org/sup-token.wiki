@@ -1,7 +1,7 @@
 # Base Sepolia
 ## 27 Nov. 2024
 ```
-➜  contracts git:(dev) forge script script/Deploy.s.sol:DeployScript --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --broadcast -vvv
+forge script script/Deploy.s.sol:DeployScript --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --broadcast -vvv
 
 [⠒] Compiling...
 No files changed, compilation skipped
