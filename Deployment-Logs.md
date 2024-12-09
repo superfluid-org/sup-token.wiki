@@ -1,6 +1,6 @@
 # 9 Dec. 2024
 ## Ethereum Sepolia
-### Token Contracts
+### L1 Token Contract
 ```
 OWNER=0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831 \
 INITIAL_SUPPLY=1000000000000000000000000000 \
@@ -53,6 +53,7 @@ Sensitive values saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/co
 ```
 
 ## Base Sepolia
+### L2 Token Contract
 ```
 OWNER=0xE5C5334b701DEfC0698e854846b52ee4261BB6cd \
 INITIAL_SUPPLY=0 \
