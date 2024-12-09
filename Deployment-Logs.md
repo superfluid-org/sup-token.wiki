@@ -1,6 +1,6 @@
-# Token Contracts
-## Ethereum Sepolia (FLUID ERC20)
-### 9 Dec. 2024
+# 9 Dec. 2024
+## Ethereum Sepolia
+### Token Contracts
 ```
 OWNER=0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831 \
 INITIAL_SUPPLY=1000000000000000000000000000 \
@@ -51,9 +51,8 @@ Transactions saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contra
 
 Sensitive values saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contracts/cache/DeployFluidToken.s.sol/11155111/run-latest.json
 ```
-## Base Sepolia (FLUIDx SuperToken)
-### 9 Dec. 2024
 
+## Base Sepolia
 ```
 OWNER=0xE5C5334b701DEfC0698e854846b52ee4261BB6cd \
 INITIAL_SUPPLY=0 \
@@ -123,9 +122,7 @@ Transactions saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contra
 Sensitive values saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contracts/cache/DeployFluidToken.s.sol/84532/run-latest.json
 ```
 
-# Locker Contracts
-## Base Sepolia
-### 9 Dec. 2024
+### Locker Contracts
 ```
 FLUID_ADDRESS=0x8366107974417E0e611fAbc8C38BeCbE199d502a \
 GOVERNOR_ADDRESS=0xe7143e87661418DEA122941e01Fdb3f9Acfd02aB \
@@ -299,7 +296,7 @@ Transactions saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contra
 
 Sensitive values saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contracts/cache/Deploy.s.sol/84532/run-latest.json
 ```
-### 27 Nov. 2024
+# 27 Nov. 2024
 ```
 forge script script/Deploy.s.sol:DeployScript --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --broadcast -vvv
 
@@ -451,7 +448,7 @@ Paid: 0.00000000014099604 ETH (178476 gas * 0.00000079 gwei)
 ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
 ```
 
-## 18 Nov. 2024
+# 18 Nov. 2024
 ```
 == Logs ==
   GIT REVISION :
