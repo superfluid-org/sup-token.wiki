@@ -1,5 +1,5 @@
 # Token Contracts
-## Ethereum Sepolia
+## Ethereum Sepolia (FLUID ERC20)
 ### 9 Dec. 2024
 ```
 OWNER=0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831 \
@@ -50,6 +50,77 @@ ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
 Transactions saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contracts/broadcast/DeployFluidToken.s.sol/11155111/run-latest.json
 
 Sensitive values saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contracts/cache/DeployFluidToken.s.sol/11155111/run-latest.json
+```
+
+## Base Sepolia (FLUIDx SuperToken)
+
+```
+OWNER=0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831 \
+INITIAL_SUPPLY=0 \
+REMOTE_TOKEN=0x3A193aC8FcaCCDa817c174D04081C105154a8441 \
+NATIVE_BRIDGE=0x4200000000000000000000000000000000000010 \
+SUPERTOKEN_FACTORY=0x7447E94Dfe3d804a9f46Bf12838d467c912C8F6C \
+forge script script/DeployFluidToken.s.sol:DeployOPFluidSuperToken --ffi --rpc-url $BASE_SEPOLIA_RPC_URL -vvv --broadcast
+[⠊] Compiling...
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION :
+  c2648d4
+ (dirty)
+
+  Deploying "FLUID OP Bridged Super Token" with params:
+    owner: 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
+    initialSupply: 0
+  Deployer address 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
+  OPBridgedSuperTokenProxy deployed at 0x5D092435E60Ed191615dF0662277197f1A631124
+  --- SuperTokenFactory: 0x7447E94Dfe3d804a9f46Bf12838d467c912C8F6C
+  --- NativeBridge: 0x4200000000000000000000000000000000000010
+  --- RemoteToken: 0x3A193aC8FcaCCDa817c174D04081C105154a8441
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 84532
+
+Estimated gas price: 0.000100566 gwei
+
+Estimated total gas used for script: 1933422
+
+Estimated amount required: 0.000000194436516852 ETH
+
+==========================
+
+##### base-sepolia
+✅  [Success]Hash: 0x557cad9af211dc17ce6f8bbe7cd56ed68ffb359ef3df43074ac0fc91885a1475
+Contract Address: 0x5D092435E60Ed191615dF0662277197f1A631124
+Block: 18983444
+Paid: 0.000000122260420582 ETH (1219154 gas * 0.000100283 gwei)
+
+
+##### base-sepolia
+✅  [Success]Hash: 0x8f45837320244f56de1ea73099c3c0aeadf28c6f0bafcf2942354b8bd7f3568f
+Block: 18983444
+Paid: 0.000000022743983834 ETH (226798 gas * 0.000100283 gwei)
+
+
+##### base-sepolia
+✅  [Success]Hash: 0x9d14e1e7b8b3ca3b2277eee5de1297a926eaecd0977d932655878c959cf7c836
+Block: 18983444
+Paid: 0.000000002594521776 ETH (25872 gas * 0.000100283 gwei)
+
+✅ Sequence #1 on base-sepolia | Total Paid: 0.000000147598926192 ETH (1471824 gas * avg 0.000100283 gwei)
+                                                                                                                                                                                                                                                                                                   
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contracts/broadcast/DeployFluidToken.s.sol/84532/run-latest.json
+
+Sensitive values saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contracts/cache/DeployFluidToken.s.sol/84532/run-latest.json
 ```
 
 # Locker Contracts
