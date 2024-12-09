@@ -1,5 +1,60 @@
-# Base Sepolia
-## 27 Nov. 2024
+# Token Contracts
+## Ethereum Sepolia
+### 9 Dec. 2024
+```
+OWNER=0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831 \
+INITIAL_SUPPLY=1000000000000000000000000000 \
+forge script script/DeployFluidToken.s.sol:DeployL1FluidToken --ffi -vvv --rpc-url $SEPOLIA_RPC_URL --broadcast 
+[⠊] Compiling...
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION :
+  c2648d4
+ (dirty)
+
+  Deploying "FLUID Token ERC20" with params:
+    owner: 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
+    initialSupply: 1000000000000000000000000000
+  Deployer address 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
+  $FLUID Token contract deployed at 0x3A193aC8FcaCCDa817c174D04081C105154a8441
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 11155111
+
+Estimated gas price: 14.247956801 gwei
+
+Estimated total gas used for script: 2486681
+
+Estimated amount required: 0.035430123465867481 ETH
+
+==========================
+
+##### sepolia
+✅  [Success]Hash: 0x067d2adb8f85b1ab81bea6172e949352aab5f8b57b1f899ef7a304754106d7cf
+Contract Address: 0x3A193aC8FcaCCDa817c174D04081C105154a8441
+Block: 7242513
+Paid: 0.01312810266110511 ETH (1913534 gas * 6.860658165 gwei)
+
+✅ Sequence #1 on sepolia | Total Paid: 0.01312810266110511 ETH (1913534 gas * avg 6.860658165 gwei)
+                                                                                                                                                                                                                                                                                                   
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contracts/broadcast/DeployFluidToken.s.sol/11155111/run-latest.json
+
+Sensitive values saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contracts/cache/DeployFluidToken.s.sol/11155111/run-latest.json
+```
+
+# Locker Contracts
+## Base Sepolia
+### 27 Nov. 2024
 ```
 forge script script/Deploy.s.sol:DeployScript --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --broadcast -vvv
 
