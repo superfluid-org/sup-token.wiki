@@ -1,11 +1,10 @@
 # Token Contracts
 ## Ethereum Sepolia (FLUID ERC20)
 ### 9 Dec. 2024
-```
 OWNER=0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831 \
 INITIAL_SUPPLY=1000000000000000000000000000 \
-forge script script/DeployFluidToken.s.sol:DeployL1FluidToken --ffi -vvv --rpc-url $SEPOLIA_RPC_URL --broadcast 
-[⠊] Compiling...
+forge script script/DeployFluidToken.s.sol:DeployL1FluidToken --ffi --rpc-url $SEPOLIA_RPC_URL --broadcast -vvv
+[⠒] Compiling...
 No files changed, compilation skipped
 Script ran successfully.
 
@@ -18,7 +17,7 @@ Script ran successfully.
     owner: 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
     initialSupply: 1000000000000000000000000000
   Deployer address 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
-  $FLUID Token contract deployed at 0x3A193aC8FcaCCDa817c174D04081C105154a8441
+  $FLUID Token contract deployed at 0x2dCFbF5BcE0522257E78bF164871770D30634A96
 
 ## Setting up 1 EVM.
 
@@ -26,21 +25,21 @@ Script ran successfully.
 
 Chain 11155111
 
-Estimated gas price: 14.247956801 gwei
+Estimated gas price: 19.84786381 gwei
 
 Estimated total gas used for script: 2486681
 
-Estimated amount required: 0.035430123465867481 ETH
+Estimated amount required: 0.04935530582691461 ETH
 
 ==========================
 
 ##### sepolia
-✅  [Success]Hash: 0x067d2adb8f85b1ab81bea6172e949352aab5f8b57b1f899ef7a304754106d7cf
-Contract Address: 0x3A193aC8FcaCCDa817c174D04081C105154a8441
-Block: 7242513
-Paid: 0.01312810266110511 ETH (1913534 gas * 6.860658165 gwei)
+✅  [Success]Hash: 0x80b839725678771317064efaf03bb74c28a768d7230f17efe4c083122a37caa7
+Contract Address: 0x2dCFbF5BcE0522257E78bF164871770D30634A96
+Block: 7242989
+Paid: 0.019492439702399202 ETH (1913534 gas * 10.186617903 gwei)
 
-✅ Sequence #1 on sepolia | Total Paid: 0.01312810266110511 ETH (1913534 gas * avg 6.860658165 gwei)
+✅ Sequence #1 on sepolia | Total Paid: 0.019492439702399202 ETH (1913534 gas * avg 10.186617903 gwei)
                                                                                                                                                                                                                                                                                                    
 
 ==========================
@@ -58,10 +57,10 @@ Sensitive values saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/co
 ```
 OWNER=0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831 \
 INITIAL_SUPPLY=0 \
-REMOTE_TOKEN=0x3A193aC8FcaCCDa817c174D04081C105154a8441 \
+REMOTE_TOKEN=0x2dCFbF5BcE0522257E78bF164871770D30634A96 \
 NATIVE_BRIDGE=0x4200000000000000000000000000000000000010 \
 SUPERTOKEN_FACTORY=0x7447E94Dfe3d804a9f46Bf12838d467c912C8F6C \
-forge script script/DeployFluidToken.s.sol:DeployOPFluidSuperToken --ffi --rpc-url $BASE_SEPOLIA_RPC_URL -vvv --broadcast
+forge script script/DeployFluidToken.s.sol:DeployOPFluidSuperToken --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --broadcast -vvv
 [⠊] Compiling...
 No files changed, compilation skipped
 Script ran successfully.
@@ -75,10 +74,10 @@ Script ran successfully.
     owner: 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
     initialSupply: 0
   Deployer address 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
-  OPBridgedSuperTokenProxy deployed at 0x5D092435E60Ed191615dF0662277197f1A631124
+  OPBridgedSuperTokenProxy deployed at 0xCc0c1B1A795DFE2Bd99a36E63ED2736772839809
   --- SuperTokenFactory: 0x7447E94Dfe3d804a9f46Bf12838d467c912C8F6C
   --- NativeBridge: 0x4200000000000000000000000000000000000010
-  --- RemoteToken: 0x3A193aC8FcaCCDa817c174D04081C105154a8441
+  --- RemoteToken: 0x2dCFbF5BcE0522257E78bF164871770D30634A96
 
 ## Setting up 1 EVM.
 
@@ -86,33 +85,33 @@ Script ran successfully.
 
 Chain 84532
 
-Estimated gas price: 0.000100566 gwei
+Estimated gas price: 0.000001326 gwei
 
 Estimated total gas used for script: 1933422
 
-Estimated amount required: 0.000000194436516852 ETH
+Estimated amount required: 0.000000002563717572 ETH
 
 ==========================
 
 ##### base-sepolia
-✅  [Success]Hash: 0x557cad9af211dc17ce6f8bbe7cd56ed68ffb359ef3df43074ac0fc91885a1475
-Contract Address: 0x5D092435E60Ed191615dF0662277197f1A631124
-Block: 18983444
-Paid: 0.000000122260420582 ETH (1219154 gas * 0.000100283 gwei)
+✅  [Success]Hash: 0x4d0a3bbcc7044540d8ebf9053cc54d2a609357830d0c248a84f2e0e5921cd28d
+Block: 18986193
+Paid: 0.000000000026699904 ETH (25872 gas * 0.000001032 gwei)
 
 
 ##### base-sepolia
-✅  [Success]Hash: 0x8f45837320244f56de1ea73099c3c0aeadf28c6f0bafcf2942354b8bd7f3568f
-Block: 18983444
-Paid: 0.000000022743983834 ETH (226798 gas * 0.000100283 gwei)
+✅  [Success]Hash: 0xdf2fe694058c6caafdda8daa55cf659c5cbaf556c79d3f8ff144695f23472a9e
+Contract Address: 0xCc0c1B1A795DFE2Bd99a36E63ED2736772839809
+Block: 18986193
+Paid: 0.000000001258166928 ETH (1219154 gas * 0.000001032 gwei)
 
 
 ##### base-sepolia
-✅  [Success]Hash: 0x9d14e1e7b8b3ca3b2277eee5de1297a926eaecd0977d932655878c959cf7c836
-Block: 18983444
-Paid: 0.000000002594521776 ETH (25872 gas * 0.000100283 gwei)
+✅  [Success]Hash: 0x01bc3c9d95209703cbf13028423aa07cd7b4e8f47b0d9374e049ca0bbe8d432f
+Block: 18986193
+Paid: 0.000000000234055536 ETH (226798 gas * 0.000001032 gwei)
 
-✅ Sequence #1 on base-sepolia | Total Paid: 0.000000147598926192 ETH (1471824 gas * avg 0.000100283 gwei)
+✅ Sequence #1 on base-sepolia | Total Paid: 0.000000001518922368 ETH (1471824 gas * avg 0.000001032 gwei)
                                                                                                                                                                                                                                                                                                    
 
 ==========================
