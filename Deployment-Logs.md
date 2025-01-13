@@ -1,6 +1,298 @@
-# 9 Dec. 2024
+# 13 Jan. 2025
+
 ## Ethereum Sepolia
+
 ### L1 Token Contract
+
+```shell
+OWNER=0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831 \
+INITIAL_SUPPLY=1000000000000000000000000000 \
+forge script script/token/DeploySupToken.s.sol:DeployL1SupToken --ffi --rpc-url $SEPOLIA_RPC_URL --broadcast -vvv --verify --etherscan-api-key ${ETHERSCAN_API_KEY}
+[⠊] Compiling...
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION :
+  d84f133
+
+  Deploying "$SUP Token ERC20" with params:
+    owner: 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
+    initialSupply: 1000000000000000000000000000
+  Deployer address 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
+  $SUP Token contract deployed at 0xe1F66A06c08911203e093303Eb9Ff07EdbFFe030
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 11155111
+
+Estimated gas price: 122.028709331 gwei
+
+Estimated total gas used for script: 2447014
+
+Estimated amount required: 0.298605960134887634 ETH
+
+==========================
+
+##### sepolia
+✅  [Success] Hash: 0x92d519ef53e88058d456e259a02f597948f90b5eb5e644ad6da0540035cb797f
+Contract Address: 0xe1F66A06c08911203e093303Eb9Ff07EdbFFe030
+Block: 7481507
+Paid: 0.129295304073069236 ETH (1882319 gas * 68.689368844 gwei)
+
+✅ Sequence #1 on sepolia | Total Paid: 0.129295304073069236 ETH (1882319 gas * avg 68.689368844 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+```
+
+## Base Sepolia
+
+### L2 Token Contract
+
+```shell
+OWNER=0xE5C5334b701DEfC0698e854846b52ee4261BB6cd \
+INITIAL_SUPPLY=0 \
+REMOTE_TOKEN=0xe1F66A06c08911203e093303Eb9Ff07EdbFFe030 \
+NATIVE_BRIDGE=0x4200000000000000000000000000000000000010 \
+SUPERTOKEN_FACTORY=0x7447E94Dfe3d804a9f46Bf12838d467c912C8F6C \
+forge script script/token/DeploySupToken.s.sol:DeployOPSupSuperToken --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --broadcast -vvv --verify --etherscan-api-key ${BASESCAN_API_KEY}
+[⠊] Compiling...
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION :
+  d84f133
+
+  Deploying "SUP OP Bridged Super Token" with params:
+    owner: 0xE5C5334b701DEfC0698e854846b52ee4261BB6cd
+    initialSupply: 0
+  Deployer address 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
+  $SUP OPBridgedSuperToken deployed at 0xFd62b398DD8a233ad37156690631fb9515059d6A
+  --- SuperTokenFactory: 0x7447E94Dfe3d804a9f46Bf12838d467c912C8F6C
+  --- NativeBridge: 0x4200000000000000000000000000000000000010
+  --- RemoteToken: 0xe1F66A06c08911203e093303Eb9Ff07EdbFFe030
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 84532
+
+Estimated gas price: 0.196009528 gwei
+
+Estimated total gas used for script: 1907433
+
+Estimated amount required: 0.000373875042021624 ETH
+
+==========================
+
+##### base-sepolia
+✅  [Success] Hash: 0xd3d1ba7d02530088dc734cbe2663b5dbfd0eeebb121dd3cb58f77aa1dc23a913
+Block: 20495695
+Paid: 0.00000282007979603 ETH (28669 gas * 0.09836687 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x46abec06fbb26e45154255259c55758471cf2c013e4628522fd8c394091359e4
+Contract Address: 0xFd62b398DD8a233ad37156690631fb9515059d6A
+Block: 20495695
+Paid: 0.00011763871043666 ETH (1195918 gas * 0.09836687 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x2c35ca089a6d381ffd762b4f34ff37f6b92e5cde50ef6ca2b290d2b8bb9f6dc8
+Block: 20495695
+Paid: 0.0000223007530977 ETH (226710 gas * 0.09836687 gwei)
+
+✅ Sequence #1 on base-sepolia | Total Paid: 0.00014275954333039 ETH (1451297 gas * avg 0.09836687 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+```
+
+### Locker Contracts
+
+```shell
+FLUID_ADDRESS=0xFd62b398DD8a233ad37156690631fb9515059d6A \
+GOVERNOR_ADDRESS=0xe7143e87661418DEA122941e01Fdb3f9Acfd02aB \
+TREASURY_ADDRESS=0xe7143e87661418DEA122941e01Fdb3f9Acfd02aB \
+PAUSE_FACTORY_LOCKER_CREATION=false \
+FLUID_UNLOCK_STATUS=false \
+forge script script/Deploy.s.sol:DeployScript --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --broadcast -vvv --verify --etherscan-api-key ${BASESCAN_API_KEY}
+[⠊] Compiling...
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION :
+  d84f133
+
+
+  *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
+  |
+  | Deployer Address          : 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
+  | FLUID Token Address       : 0xFd62b398DD8a233ad37156690631fb9515059d6A
+  | Governor Address          : 0xe7143e87661418DEA122941e01Fdb3f9Acfd02aB
+  | Treasury Address          : 0xe7143e87661418DEA122941e01Fdb3f9Acfd02aB
+  | Factory Pause Status      : false
+  | Locker Unlock Status      : false
+  *------------------------------------------------------------------------------------------*
+
+  *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
+  |                                                                                          |
+  | FluidEPProgramManager (Logic)   : deployed at 0x151fAA8F7De5b32A32067000175DaAacA862B128 |
+  | FluidEPProgramManager (Proxy)   : deployed at 0xA8f867fA115f64F9728Fc4fd4Ce959f12442a86E |
+  | StakingRewardController (Logic) : deployed at 0xAe665c8154B15Bf4F7a3f813dB71D40624b7Dac7 |
+  | StakingRewardController (Proxy) : deployed at 0xC2569d417f3f255b30966D21EB31fFCb76b05150 |
+  | FluidLocker (Logic)             : deployed at 0x77769118b297Eb03D01cf7D093E4D135470707B6 |
+  | FluidLocker (Beacon)            : deployed at 0xa67d2E26843793048990e3e8e0e7120Eb3cc8ad8 |
+  | Fontaine (Logic)                : deployed at 0xf8dA8dF03A567FBc1A4e567bdA7C3883e6E674bB |
+  | Fontaine (Beacon)               : deployed at 0xC853A70737259e245582Dd03947b49BD39BB2044 |
+  | FluidLockerFactory (Logic)      : deployed at 0xd24f152086b2cd2BB4617cadd76c58C6dEFa3b94 |
+  | FluidLockerFactory (Proxy)      : deployed at 0x9ecF49AC7E0F42B4D272dC95Cbfe0119454B1988 |
+  *------------------------------------------------------------------------------------------*
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 84532
+
+Estimated gas price: 0.193382692 gwei
+
+Estimated total gas used for script: 15568996
+
+Estimated amount required: 0.003010774358217232 ETH
+
+==========================
+
+##### base-sepolia
+✅  [Success] Hash: 0x21300e69eb3a1cca6b630d45a7ca426dfbf1f3bfff0658dd4d339d88aa257ff3
+Contract Address: 0xC853A70737259e245582Dd03947b49BD39BB2044
+Block: 20496038
+Paid: 0.0000271743068376 ETH (286260 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x1016cb2be9e38e6ac1fa4f6f5492777e5423e24f9cf754e89c5fc781c28c93ce
+Contract Address: 0xA8f867fA115f64F9728Fc4fd4Ce959f12442a86E
+Block: 20496038
+Paid: 0.00001915178240124 ETH (201749 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x8350cf986f240156a018668c6177c6e04d4ae41da1fae3c8f54a77da23d00745
+Block: 20496038
+Paid: 0.00000271420310592 ETH (28592 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x48f2a7210be9c3076b210470aaf68f4f9a649438fa7f034d15ebfe03afc52b29
+Contract Address: 0xf8dA8dF03A567FBc1A4e567bdA7C3883e6E674bB
+Block: 20496038
+Paid: 0.00012803269690224 ETH (1348724 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0xbbc88d1783df543638990b4de3368f2da96884954b6ada711b91a5aadd3c65b7
+Contract Address: 0xAe665c8154B15Bf4F7a3f813dB71D40624b7Dac7
+Block: 20496038
+Paid: 0.000075741284385 ETH (797875 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x487f2b4f6955d4720fe7207690570356bddabb7e843a75402b0e51eee56998df
+Contract Address: 0x151fAA8F7De5b32A32067000175DaAacA862B128
+Block: 20496038
+Paid: 0.00036387560682144 ETH (3833144 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x31162de8fc8de565de8db8da22335a64afff5bdda947fa9aba881c47377a1d4d
+Contract Address: 0xC2569d417f3f255b30966D21EB31fFCb76b05150
+Block: 20496038
+Paid: 0.00005661798061176 ETH (596426 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x05510872fe2e2d22247a983c6ac07897c6716ade8af2628156638f598b7c06c3
+Contract Address: 0x77769118b297Eb03D01cf7D093E4D135470707B6
+Block: 20496038
+Paid: 0.000299027967219 ETH (3150025 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0xf78fb884df5ee7a48087464f89a123828984c4fd40560a2118eccbbb452ce8a9
+Block: 20496038
+Paid: 0.00000271420310592 ETH (28592 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x0575a554b1d445f6e839b34e53e050797a0f6e5a608154f1edff5846ad1ba419
+Contract Address: 0xa67d2E26843793048990e3e8e0e7120Eb3cc8ad8
+Block: 20496038
+Paid: 0.0000271743068376 ETH (286260 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x92ea72c1df952eeeab3e464af171c4654521d07219c933eb7e549277fbe0abe7
+Contract Address: 0xd24f152086b2cd2BB4617cadd76c58C6dEFa3b94
+Block: 20496038
+Paid: 0.00009993065129316 ETH (1052691 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x6653e7efb9e1f761a166713a6b5f5eb55e63b4bdbdb9e2731802896c441d16b5
+Contract Address: 0x9ecF49AC7E0F42B4D272dC95Cbfe0119454B1988
+Block: 20496038
+Paid: 0.0000167966947944 ETH (176940 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x6836f4e82871aceaff2e3541712068724911b812458061bb7311a257b8191e12
+Block: 20496038
+Paid: 0.00000318609397188 ETH (33563 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x0e47cf0866695e462554c4f89f8207d18d3944b809a703753aa04a785c38714b
+Block: 20496038
+Paid: 0.0000048480117732 ETH (51070 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0xdc691eb221d10b41f1bae52eda79c21a1e3804efe5057fd57867580f0fa684a2
+Block: 20496038
+Paid: 0.00000495888856488 ETH (52238 gas * 0.09492876 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0xd5a7b138cb028081e918b43a959621ec311a8200bb915b5a8c7f7b0a0c2731d1
+Block: 20496038
+Paid: 0.0000031881824046 ETH (33585 gas * 0.09492876 gwei)
+
+✅ Sequence #1 on base-sepolia | Total Paid: 0.00113513286102984 ETH (11957734 gas * avg 0.09492876 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+```
+
+# 9 Dec. 2024
+
+## Ethereum Sepolia
+
+### L1 Token Contract
+
 ```
 OWNER=0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831 \
 INITIAL_SUPPLY=1000000000000000000000000000 \
@@ -41,7 +333,7 @@ Block: 7244668
 Paid: 0.147831998163441186 ETH (1913534 gas * 77.256008079 gwei)
 
 ✅ Sequence #1 on sepolia | Total Paid: 0.147831998163441186 ETH (1913534 gas * avg 77.256008079 gwei)
-                                                                                                                                                                                                                                                                                                 
+
 
 ==========================
 
@@ -53,7 +345,9 @@ Sensitive values saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/co
 ```
 
 ## Base Sepolia
+
 ### L2 Token Contract
+
 ```
 OWNER=0xE5C5334b701DEfC0698e854846b52ee4261BB6cd \
 INITIAL_SUPPLY=0 \
@@ -112,7 +406,7 @@ Block: 18997073
 Paid: 0.000000011638592966 ETH (226798 gas * 0.000051317 gwei)
 
 ✅ Sequence #1 on base-sepolia | Total Paid: 0.000000075673279808 ETH (1474624 gas * avg 0.000051317 gwei)
-                                                                                                                                                                                                                                                                                                 
+
 
 ==========================
 
@@ -124,6 +418,7 @@ Sensitive values saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/co
 ```
 
 ### Locker Contracts
+
 ```
 FLUID_ADDRESS=0x8366107974417E0e611fAbc8C38BeCbE199d502a \
 GOVERNOR_ADDRESS=0xe7143e87661418DEA122941e01Fdb3f9Acfd02aB \
@@ -142,9 +437,9 @@ Script ran successfully.
   7cf935d
  (dirty)
 
-  
+
   *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
-  |                                                                                    
+  |
   | Deployer Address          : 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
   | FLUID Token Address       : 0x8366107974417E0e611fAbc8C38BeCbE199d502a
   | Governor Address          : 0xe7143e87661418DEA122941e01Fdb3f9Acfd02aB
@@ -152,7 +447,7 @@ Script ran successfully.
   | Factory Pause Status      : false
   | Locker Unlock Status      : true
   *------------------------------------------------------------------------------------------*
-  
+
   *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
   |                                                                                          |
   | FluidEPProgramManager (Logic)   : deployed at 0xf304464faAFD0F61d8048e410d75F9884696Fcc0 |
@@ -287,7 +582,7 @@ Block: 18997163
 Paid: 0.0000000051244102 ETH (51100 gas * 0.000100282 gwei)
 
 ✅ Sequence #1 on base-sepolia | Total Paid: 0.000001067363099712 ETH (10643616 gas * avg 0.000100282 gwei)
-                                                                                                                                                                                                                                                                                                 
+
 
 ==========================
 
@@ -297,7 +592,9 @@ Transactions saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contra
 
 Sensitive values saved to: /Users/pierrelouvel/_dev/superfluid/fluid/packages/contracts/cache/Deploy.s.sol/84532/run-latest.json
 ```
+
 # 27 Nov. 2024
+
 ```
 forge script script/Deploy.s.sol:DeployScript --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --broadcast -vvv
 
@@ -309,9 +606,9 @@ Script ran successfully.
   GIT REVISION :
   adc84e9
 
-  
+
   *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
-  |                                                                                    
+  |
   | Deployer Address          : 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
   | FLUID Token Address       : 0x3A193aC8FcaCCDa817c174D04081C105154a8441
   | Governor Address          : 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
@@ -319,7 +616,7 @@ Script ran successfully.
   | Factory Pause Status      : false
   | Locker Unlock Status      : true
   *------------------------------------------------------------------------------------------*
-  
+
   *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
   |                                                                                          |
   | FluidEPProgramManager (Logic)   : deployed at 0x0A393C254c012Ac019898422CcBA1a6830c4171C |
@@ -442,7 +739,7 @@ Block: 18479791
 Paid: 0.00000000014099604 ETH (178476 gas * 0.00000079 gwei)
 
 ✅ Sequence #1 on base-sepolia | Total Paid: 0.000000007860473776 ETH (9960893 gas * avg 0.000000789 gwei)
-                                                                                                                                                                                                                                                                                    
+
 
 ==========================
 
@@ -450,14 +747,15 @@ ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
 ```
 
 # 18 Nov. 2024
+
 ```
 == Logs ==
   GIT REVISION :
   8aa3402
 
-  
+
   *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
-  |                                                                                    
+  |
   | Deployer Address          : 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
   | FLUID Token Address       : 0x3A193aC8FcaCCDa817c174D04081C105154a8441
   | Governor Address          : 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
@@ -465,7 +763,7 @@ ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
   | Factory Pause Status      : false
   | Locker Unlock Status      : true
   *------------------------------------------------------------------------------------------*
-  
+
   *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
   |                                                                                          |
   | FluidEPProgramManager (Logic)   : deployed at 0xb183b05F37027d6A17d1dC0bfbF629dd3ebe6b8C |
