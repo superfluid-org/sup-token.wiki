@@ -1,3 +1,74 @@
+# 14 Feb. 2025
+
+## Base Mainnet
+
+### Token Contracts
+
+```shell
+OWNER=0x011E5Ee334F9af11c631B362f1E0cbab4E15642a \
+INITIAL_SUPPLY=0 \
+REMOTE_TOKEN=0xD05001Db979ff2f1a3B2105875d3454E90dd2961 \
+NATIVE_BRIDGE=0x4200000000000000000000000000000000000010 \
+SUPERTOKEN_FACTORY=0xe20B9a38E0c96F61d1bA6b42a61512D56Fea1Eb3 \
+forge script script/token/DeploySupToken.s.sol:DeployOPSupSuperToken --ffi --rpc-url $BASE_MAINNET_RPC_URL --broadcast --verify --etherscan-api-key $BASESCAN_API_KEY
+[⠊] Compiling...
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION :
+  4e716b7
+ (dirty)
+
+  Deploying "SUP OP Bridged Super Token" with params:
+    owner: 0x011E5Ee334F9af11c631B362f1E0cbab4E15642a
+    initialSupply: 0
+  Deployer address 0x011E5Ee334F9af11c631B362f1E0cbab4E15642a
+  $SUP OPBridgedSuperToken deployed at 0xa69f80524381275A7fFdb3AE01c54150644c8792
+  --- SuperTokenFactory: 0xe20B9a38E0c96F61d1bA6b42a61512D56Fea1Eb3
+  --- NativeBridge: 0x4200000000000000000000000000000000000010
+  --- RemoteToken: 0xD05001Db979ff2f1a3B2105875d3454E90dd2961
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 8453
+
+Estimated gas price: 0.010362006 gwei
+
+Estimated total gas used for script: 1903692
+
+Estimated amount required: 0.000019726067926152 ETH
+
+==========================
+
+##### base
+✅  [Success] Hash: 0x7c803b44a92e832890e608060085ece7161a8090c01e791b81cc85f8a57818a6
+Block: 26378644
+Paid: 0.000000146760398835 ETH (25869 gas * 0.005673215 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x0daad226c60b7088ef5878c5aaf34dde73bd9c518dd31d0183390ae4b41774ee
+Contract Address: 0xa69f80524381275A7fFdb3AE01c54150644c8792
+Block: 26378644
+Paid: 0.00000678525591144 ETH (1196016 gas * 0.005673215 gwei)
+
+
+##### base
+✅  [Success] Hash: 0xca30523b998c35a13950b6a75ab016302db32c8f292a1fb10b7017efd81f6d9c
+Block: 26378644
+Paid: 0.00000128617457265 ETH (226710 gas * 0.005673215 gwei)
+
+✅ Sequence #1 on base | Total Paid: 0.000008218190882925 ETH (1448595 gas * avg 0.005673215 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+```
+
 # 31 Jan. 2025
 
 ## Base Mainnet
