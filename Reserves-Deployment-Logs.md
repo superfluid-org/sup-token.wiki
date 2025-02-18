@@ -1,4 +1,4 @@
-# 14 Feb. 2025
+# Feb. 2025
 
 ## Base Mainnet
 
@@ -62,6 +62,176 @@ Block: 26378644
 Paid: 0.00000128617457265 ETH (226710 gas * 0.005673215 gwei)
 
 ✅ Sequence #1 on base | Total Paid: 0.000008218190882925 ETH (1448595 gas * avg 0.005673215 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+```
+
+### Locker Contracts
+
+```shell
+FLUID_ADDRESS=0xa69f80524381275A7fFdb3AE01c54150644c8792 \
+GOVERNOR_ADDRESS=0xac808840f02c47C05507f48165d2222FF28EF4e1 \
+TREASURY_ADDRESS=0xac808840f02c47C05507f48165d2222FF28EF4e1 \
+PAUSE_FACTORY_LOCKER_CREATION=false \
+FLUID_UNLOCK_STATUS=false \
+forge script script/Deploy.s.sol:DeployScript --ffi --rpc-url $BASE_MAINNET_RPC_URL --broadcast -vvv --verify --etherscan-api-key $BASESCAN_API_KEY
+[⠊] Compiling...
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION :
+  460c8ad
+ (dirty)
+
+
+  *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
+  |
+  | Deployer Address          : 0x011E5Ee334F9af11c631B362f1E0cbab4E15642a
+  | FLUID Token Address       : 0xa69f80524381275A7fFdb3AE01c54150644c8792
+  | Governor Address          : 0xac808840f02c47C05507f48165d2222FF28EF4e1
+  | Treasury Address          : 0xac808840f02c47C05507f48165d2222FF28EF4e1
+  | Factory Pause Status      : false
+  | Locker Unlock Status      : false
+  *------------------------------------------------------------------------------------------*
+
+  *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
+  |                                                                                          |
+  | FluidEPProgramManager (Logic)   : deployed at 0xee117cD6F04FB85c5bb1bBeB59Bf1F9E16E05764 |
+  | FluidEPProgramManager (Proxy)   : deployed at 0x1e32cf099992E9D3b17eDdDFFfeb2D07AED95C6a |
+  | StakingRewardController (Logic) : deployed at 0x4f69302E435f6D6c9eD40719098B13265027D8C2 |
+  | StakingRewardController (Proxy) : deployed at 0xb19Ae25A98d352B36CED60F93db926247535048b |
+  | FluidLocker (Logic)             : deployed at 0xFfc5222f21170a1609af02A3e81f5a5C7b486C5A |
+  | FluidLocker (Beacon)            : deployed at 0x664161f0974F5B17FB1fD3FDcE5D1679E829176c |
+  | Fontaine (Logic)                : deployed at 0xbFe2ceE2Cc266f26Aaf434Ef69e390FC2a0033fA |
+  | Fontaine (Beacon)               : deployed at 0xA26FbA47Da24F7DF11b3E4CF60Dcf7D1691Ae47d |
+  | FluidLockerFactory (Logic)      : deployed at 0xf6EED68979870941AEF88914534F67d06Ae15B80 |
+  | FluidLockerFactory (Proxy)      : deployed at 0xA6694cAB43713287F7735dADc940b555db9d39D9 |
+  *------------------------------------------------------------------------------------------*
+
+  ## Setting up 1 EVM.
+
+==========================
+
+Chain 8453
+
+Estimated gas price: 0.006275172 gwei
+
+Estimated total gas used for script: 15802554
+
+Estimated amount required: 0.000099163744389288 ETH
+
+==========================
+
+##### base
+✅  [Success] Hash: 0x311734119abe2d266271ff8e16314392e3f06de7b6f3ba0a7842688bff26413c
+Contract Address: 0xA26FbA47Da24F7DF11b3E4CF60Dcf7D1691Ae47d
+Block: 26550977
+Paid: 0.00000104260558038 ETH (286260 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x9e19ec428d40dd7fd0e399c677d6407fcfb7ad3f95b80978082921400b0eaef4
+Contract Address: 0xee117cD6F04FB85c5bb1bBeB59Bf1F9E16E05764
+Block: 26550977
+Paid: 0.000014831816487565 ETH (4072255 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x36174cf510d0d4371d332af41419c8f95bd4957d8b08d6666c07c253cd7d9f83
+Contract Address: 0xb19Ae25A98d352B36CED60F93db926247535048b
+Block: 26550977
+Paid: 0.000002172324415394 ETH (596438 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x22df895473f2dc34acb8571edb09b8c0cf2a3d8907e4366824a04252c1081ff3
+Contract Address: 0xFfc5222f21170a1609af02A3e81f5a5C7b486C5A
+Block: 26550977
+Paid: 0.000011256203089901 ETH (3090527 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0xa81aa633f442ca413f8b9d6d921bf6e37c604bbdeebd781402a6649ff5a982e0
+Block: 26550977
+Paid: 0.000000104136724496 ETH (28592 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x302cda427036e9b5822f49069ec8ef155f8ee973c33fae974749d1e2f1284642
+Block: 26550977
+Paid: 0.000000104136724496 ETH (28592 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0xfc9c54114eafc97f13e3a56edc93425714c0347b71f5b0c664ac927a05be5125
+Contract Address: 0x4f69302E435f6D6c9eD40719098B13265027D8C2
+Block: 26550977
+Paid: 0.000002906034509581 ETH (797887 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0xa0dafd3ea4d3cde55a3bf9685d33ce308f5ba40193d2b78dd664444977ea93fb
+Contract Address: 0x1e32cf099992E9D3b17eDdDFFfeb2D07AED95C6a
+Block: 26550977
+Paid: 0.000000734890154999 ETH (201773 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x2c42d2267bb9f733a33ae9b0db99e01025d7ab9e6ff85aeb322e89e37ef98df0
+Contract Address: 0x664161f0974F5B17FB1fD3FDcE5D1679E829176c
+Block: 26550977
+Paid: 0.000001042649286336 ETH (286272 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0xf334211d795885fe99d9baf3d3df46da8a375d669f76ae1ab2f628ca0e758e4a
+Contract Address: 0xbFe2ceE2Cc266f26Aaf434Ef69e390FC2a0033fA
+Block: 26550977
+Paid: 0.000004912272650012 ETH (1348724 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x3477f4a9a5cdc5bc83cae6be5ff94423016e74c832db6ae145bf37a3fb8f1da5
+Contract Address: 0xA6694cAB43713287F7735dADc940b555db9d39D9
+Block: 26550977
+Paid: 0.000000644488027176 ETH (176952 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x74ece8b89a2b2253d926f4e54c45b5a0382eb9c41d028cff99b44e10aec3303d
+Contract Address: 0xf6EED68979870941AEF88914534F67d06Ae15B80
+Block: 26550977
+Paid: 0.000003834072210633 ETH (1052691 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x9475b807b338a811fd9e245fa2082b920090339a5c1d87838dfd629836e91d31
+Block: 26550977
+Paid: 0.000000190259310794 ETH (52238 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x47a629d2d440f5e30149c88da63657c441159a573adc9947a75cec0dbb0402d7
+Block: 26550977
+Paid: 0.00000018600526441 ETH (51070 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0xdf7917cb3e532b7d55127451d5d3e86af5c9327125d933156904793b79b7afde
+Block: 26550977
+Paid: 0.000000122241916769 ETH (33563 gas * 0.003642163 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x05ef36e11080e7a78b5b3c705e559935c6980077b6920f37637eabbdcb19be8c
+Block: 26550977
+Paid: 0.000000122241916769 ETH (33563 gas * 0.003642163 gwei)
+
+✅ Sequence #1 on base | Total Paid: 0.000044206378269711 ETH (12137397 gas * avg 0.003642163 gwei)
 
 
 ==========================
