@@ -1,4 +1,4 @@
-# 17 Apr. 2025
+# 17 Apr. 2025 (Locker Creation Fee)
 
 - Date: Thu Apr 17 12:18:54 PM EEST 2025
 - Operator: Miao
@@ -45,6 +45,12 @@ Paid: 0.000014722599612862 ETH (1165561 gas * 0.012631342 gwei)
 **Step 2: DAO MultiSig to Upgrade FluidLockerFactory**
 
 (TO BE COORDINATED.)
+
+TODOs:
+
+1. [ ] Lead of DAO MultiSig to propose `FluidLockerFactory.upgradeTo` with the new locker impl from "step 1".
+2. [ ] Pass the threshold of 3 and execute the upgradeTo.
+3. [ ] Make sure "packages/contracts/README.md" is up to date with the addresses.
 
 # Feb. 2025
 
