@@ -1,3 +1,51 @@
+# 17 Apr. 2025
+
+- Date: Thu Apr 17 12:18:54 PM EEST 2025
+- Operator: Miao
+- Location: Lift99, Tallinn
+- PR: https://github.com/superfluid-finance/fluid/pull/23
+
+## Enable Locker Creation Fee on Base Mainnet
+
+**Step 1: Upgrade FluidLockerFactory Impl**
+
+```shell
+$ LOCKER_BEACON_ADDRESS=0x664161f0974F5B17FB1fD3FDcE5D1679E829176c
+  STAKING_REWARD_CONTROLLER_ADDRESS=0xb19Ae25A98d352B36CED60F93db926247535048b
+  forge script script/upgrades/deploy-factory-impl.s.sol --ffi --broadcast --verify
+== Logs ==
+  GIT REVISION : 99bf825 (dirty)
+  LOCKER_BEACON_ADDRESS=0x664161f0974F5B17FB1fD3FDcE5D1679E829176c
+  STAKING_REWARD_CONTROLLER_ADDRESS 0xb19Ae25A98d352B36CED60F93db926247535048b
+  FluidLockerFactory implementation deployed at:  0x939659D22aC378426EdF5e71Fc9bD5B89065F8A4
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 8453
+
+Estimated gas price: 0.1 gwei
+
+Estimated total gas used for script: 1515229
+
+Estimated amount required: 0.0001515229 ETH
+
+==========================
+
+##### base
+✅  [Success] Hash: 0x31096b5a5494f7932b1864836ef0404caff08e53c85842ecfbbfa8a71728809e
+Contract Address: 0x939659D22aC378426EdF5e71Fc9bD5B89065F8A4
+Block: 29046109
+Paid: 0.000014722599612862 ETH (1165561 gas * 0.012631342 gwei)
+
+✅ Sequence #1 on base | Total Paid: 0.000014722599612862 ETH (1165561 gas * avg 0.012631342 gwei)
+```
+
+**Step 2: DAO MultiSig to Upgrade FluidLockerFactory**
+
+(TO BE COORDINATED.)
+
 # Feb. 2025
 
 ## Base Mainnet
