@@ -51,6 +51,8 @@ TODOs:
 1. [ ] Lead of DAO MultiSig to propose `FluidLockerFactory.upgradeTo` with the new locker impl from "step 1".
 2. [ ] Pass the threshold of 3 and execute the upgradeTo.
 3. [ ] Make sure "packages/contracts/README.md" is up to date with the addresses.
+4. [ ] Update UI to support the fee, when enabled
+5. [ ] DAO to vote to set the fee.
 
 # Feb. 2025
 
