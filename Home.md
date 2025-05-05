@@ -1,3 +1,10 @@
+# Contract Address (Mainnet)
+
+
+| Contract Name | Contract Address |
+|--------------|----------------|
+| Superfluid Token (SUP) | [0xD05001Db979ff2f1a3B2105875d3454E90dd2961](https://etherscan.io/token/0xD05001Db979ff2f1a3B2105875d3454E90dd2961#balances) |
+
 # Contract Addresses (BASE)
 
 | Contract Name | Contract Address | SF Explorer |
