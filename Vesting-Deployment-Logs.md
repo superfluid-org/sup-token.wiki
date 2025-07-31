@@ -1,6 +1,67 @@
 # SUP Vesting Contracts deployments
 
-## Base Mainnet :
+## Base Mainnet Official Deployment
+
+### Address :
+
+`SupVestingFactory deployed at:  0x3985810F94A0A4bb24f34650D54E264AA61635B1`
+
+### Logs :
+
+```shell
+SUP_ADDRESS=0xa69f80524381275A7fFdb3AE01c54150644c8792 \
+VESTING_SCHEDULER_ADDRESS=0x7b77A34b8B76B66E97a5Ae01aD052205d5cbe257 \
+ADMIN_ADDRESS=0x790513Af0074d0426d8ca688c97070F9f146e957 \
+TREASURY_ADDRESS=0x5c0fDB8602D5721276179c51c81F0E50e36846a4 \
+forge script script/vesting/DeployVesting.s.sol:DeployVestingScript --ffi --rpc-url $BASE_MAINNET_RPC_URL --account SUP_DEPLOYER --broadcast --verify -vvv --etherscan-api-key $BASESCAN_API_KEY
+[⠊] Compiling...
+No files changed, compilation skipped
+Enter keystore password:
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION :
+  -n 4c4cc8a
+-n  (dirty)
+
+  SupVestingFactory deployed at:  0x3985810F94A0A4bb24f34650D54E264AA61635B1
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 8453
+
+Estimated gas price: 0.010909749 gwei
+
+Estimated total gas used for script: 4576658
+
+Estimated amount required: 0.000049930190038842 ETH
+
+==========================
+
+##### base
+✅  [Success] Hash: 0x18d880e26b3bbca83c913878e4cd5522ca7faa1e403be8f687e39f51c5d204f7
+Contract Address: 0x3985810F94A0A4bb24f34650D54E264AA61635B1
+Block: 33580637
+Paid: 0.000014318999802876 ETH (2431878 gas * 0.005888042 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x4cf7bfbc33fb1b8ef160f5f947fd2a4ec8370d2224dcdf0936fd0242ce61e473
+Contract Address: 0x2680C23FEB82d7B49a9Fcc35c6776b7F2e11E683
+Block: 33580637
+Paid: 0.000006409893274418 ETH (1088629 gas * 0.005888042 gwei)
+
+✅ Sequence #1 on base | Total Paid: 0.000020728893077294 ETH (3520507 gas * avg 0.005888042 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+```
+
+## Base Mainnet Preliminary Deployment (TEST CONTRACTS)
 
 ### Address :
 
