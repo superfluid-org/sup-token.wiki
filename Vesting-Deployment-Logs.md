@@ -4,7 +4,7 @@
 
 ### Address :
 
-`SupVestingFactory deployed at:  0x3985810F94A0A4bb24f34650D54E264AA61635B1`
+`SupVestingFactory deployed at:  0x3DF8A6558073e973f4c3979138Cca836C993E285`
 
 ### Logs :
 
@@ -21,10 +21,10 @@ Script ran successfully.
 
 == Logs ==
   GIT REVISION :
-  -n 4c4cc8a
+  -n abeca40
 -n  (dirty)
 
-  SupVestingFactory deployed at:  0x3985810F94A0A4bb24f34650D54E264AA61635B1
+  SupVestingFactory deployed at:  0x3DF8A6558073e973f4c3979138Cca836C993E285
 
 ## Setting up 1 EVM.
 
@@ -32,88 +32,28 @@ Script ran successfully.
 
 Chain 8453
 
-Estimated gas price: 0.010909749 gwei
+Estimated gas price: 0.02314509 gwei
 
-Estimated total gas used for script: 4576658
+Estimated total gas used for script: 4828016
 
-Estimated amount required: 0.000049930190038842 ETH
-
-==========================
-
-##### base
-✅  [Success] Hash: 0x18d880e26b3bbca83c913878e4cd5522ca7faa1e403be8f687e39f51c5d204f7
-Contract Address: 0x3985810F94A0A4bb24f34650D54E264AA61635B1
-Block: 33580637
-Paid: 0.000014318999802876 ETH (2431878 gas * 0.005888042 gwei)
-
-
-##### base
-✅  [Success] Hash: 0x4cf7bfbc33fb1b8ef160f5f947fd2a4ec8370d2224dcdf0936fd0242ce61e473
-Contract Address: 0x2680C23FEB82d7B49a9Fcc35c6776b7F2e11E683
-Block: 33580637
-Paid: 0.000006409893274418 ETH (1088629 gas * 0.005888042 gwei)
-
-✅ Sequence #1 on base | Total Paid: 0.000020728893077294 ETH (3520507 gas * avg 0.005888042 gwei)
-
-
-==========================
-
-ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
-```
-
-## Base Mainnet Preliminary Deployment (TEST CONTRACTS)
-
-### Address :
-
-`SupVestingFactory deployed at:  0xcfbBEf6b17C6c508F035E225Cf105D9F497Aa6be`
-
-### Logs :
-
-```shell
-FLUID_ADDRESS=0x1547A1FeBE691cE721FD3F60e94e444d60d6f716 \
-VESTING_SCHEDULER_ADDRESS=0x7b77A34b8B76B66E97a5Ae01aD052205d5cbe257 \
-GOVERNOR_ADDRESS=0xdc36265ca4505021250F02d3b711Dd9e9F23aD3D \
-TREASURY_ADDRESS=0xcE2f3002C4BaD18BC1c7C0a98d30aA84D15a6a31 \
-forge script script/vesting/DeployVesting.s.sol:DeployVestingScript --ffi --rpc-url $BASE_MAINNET_RPC_URL --broadcast --verify -vvv --etherscan-api-key $BASESCAN_API_KEY
-[⠊] Compiling...
-No files changed, compilation skipped
-Script ran successfully.
-
-== Logs ==
-  GIT REVISION :
-  5031e64
- (dirty)
-
-  SupVestingFactory deployed at:  0xcfbBEf6b17C6c508F035E225Cf105D9F497Aa6be
-
-## Setting up 1 EVM.
-
-==========================
-
-Chain 8453
-
-Estimated gas price: 0.01749363 gwei
-
-Estimated total gas used for script: 4494544
-
-Estimated amount required: 0.00007862588975472 ETH
+Estimated amount required: 0.00011174486484144 ETH
 
 ==========================
 
 ##### base
-✅  [Success] Hash: 0x970ec9c7d46c6a63124f79682b9d038f9b45230cebebcfa0e379991d9e32898c
-Contract Address: 0xcfbBEf6b17C6c508F035E225Cf105D9F497Aa6be
-Block: 25943494
-Paid: 0.000021908364258606 ETH (2368722 gas * 0.009249023 gwei)
+✅  [Success] Hash: 0xcbb6052e1fb2115e0216e4a841c3eeb2b86ea9fbc13f7f66402960bee798a407
+Contract Address: 0x3DF8A6558073e973f4c3979138Cca836C993E285
+Block: 33631769
+Paid: 0.000030257241733422 ETH (2530638 gas * 0.011956369 gwei)
 
 
 ##### base
-✅  [Success] Hash: 0xa7748e7d9e1036b1da4790fa2a441d8d5e86123a2c6ffa4314482e2050956248
-Contract Address: 0x84c8d437aEEE819631B012a2E82DBA6Dec4719De
-Block: 25943494
-Paid: 0.00001006867141826 ETH (1088620 gas * 0.009249023 gwei)
+✅  [Success] Hash: 0x52e790b40961904df83716b4c536c855099d8abe4625a0daa139e278b6002bd0
+Contract Address: 0x78aeE98B5304B89689a0Ad650DfD128E01D887B4
+Block: 33631769
+Paid: 0.000014147026884549 ETH (1183221 gas * 0.011956369 gwei)
 
-✅ Sequence #1 on base | Total Paid: 0.000031977035676866 ETH (3457342 gas * avg 0.009249023 gwei)
+✅ Sequence #1 on base | Total Paid: 0.000044404268617971 ETH (3713859 gas * avg 0.011956369 gwei)
 
 
 ==========================
