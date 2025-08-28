@@ -14,7 +14,7 @@
 | FluidEPProgramManager (Proxy)   | [`0x71a1975A1009e48E0BF2f621B6835db5Ea1f7706`](https://sepolia.basescan.org/address/0x71a1975A1009e48E0BF2f621B6835db5Ea1f7706) |
 | StakingRewardController (Logic) | [`0x28F0BC53b52208c8286A4C663680C2eD99d18982`](https://sepolia.basescan.org/address/0x28F0BC53b52208c8286A4C663680C2eD99d18982) |
 | StakingRewardController (Proxy) | [`0x9FC0Bb109F3e733Bd84B30F8D89685b0304fC018`](https://sepolia.basescan.org/address/0x9FC0Bb109F3e733Bd84B30F8D89685b0304fC018) |
-| FluidLocker (Logic)             | [`0x51095e6543b80ADa11766D8bD63dE1F4Ce7209fC`](https://sepolia.basescan.org/address/0x51095e6543b80ADa11766D8bD63dE1F4Ce7209fC) |
+| FluidLocker (Logic)             | [`0xDd09f940A65AB6C559d889E17Dae7639Bf013780`](https://sepolia.basescan.org/address/0xDd09f940A65AB6C559d889E17Dae7639Bf013780) |
 | FluidLocker (Beacon)            | [`0xf2880c6D68080393C1784f978417a96ab4f37c38`](https://sepolia.basescan.org/address/0xf2880c6D68080393C1784f978417a96ab4f37c38) |
 | Fontaine (Logic)                | [`0x360FD6B9395c0f3A5FFd0Cc8bc00E5c4C159591c`](https://sepolia.basescan.org/address/0x360FD6B9395c0f3A5FFd0Cc8bc00E5c4C159591c) |
 | Fontaine (Beacon)               | [`0xeBfA246A0BAd08A2A3ffB137ed75601AA41867dE`](https://sepolia.basescan.org/address/0xeBfA246A0BAd08A2A3ffB137ed75601AA41867dE) |
