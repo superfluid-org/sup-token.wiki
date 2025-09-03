@@ -114,12 +114,15 @@ ETH_SUP_POOL_ADDRESS=0x46aEd46BabdF0eb941160D32A859E24Df83758f8 \
 SWAP_ROUTER_ADDRESS=0x94cC0AaC535CCDB3C01d6787D6413C739ae12bc4 \
 forge script script/upgrades/deploy-tte.s.sol:DeployTTE_PART_II --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --account TESTNET_DEPLOYER -vvv --broadcast --verify --etherscan-api-key $ETHERSCAN_API_KEY
 [⠊] Compiling...
-No files changed, compilation skipped
+[⠢] Compiling 1 files with Solc 0.8.24
+[⠆] Solc 0.8.24 finished in 2.19s
+Compiler run successful!
 Enter keystore password:
 Script ran successfully.
 
 == Logs ==
-  GIT REVISION : -n 34311e2
+  GIT REVISION : -n 90ff2c6
+-n  (dirty)
 
   DEPLOYING SPR CONTRACTS UPGRADE ..........
   
@@ -140,7 +143,7 @@ Script ran successfully.
   
   *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
   |                                                                                          |
-  | FluidLocker (Logic)             : deployed at 0x943B1E7Aef1c277e61b707567CcF1cbCF74B297A |
+  | FluidLocker (Logic)             : deployed at 0x45A8F00d8687CEb0A5D77a3412341829a135054E |
   *------------------------------------------------------------------------------------------*
   
   
@@ -157,22 +160,22 @@ Script ran successfully.
 
 Chain 84532
 
-Estimated gas price: 0.001000138 gwei
+Estimated gas price: 0.001000128 gwei
 
-Estimated total gas used for script: 6551422
+Estimated total gas used for script: 6652831
 
-Estimated amount required: 0.000006552326096236 ETH
+Estimated amount required: 0.000006653682562368 ETH
 
 ==========================
 
 ##### base-sepolia
-✅  [Success] Hash: 0xe6e288e17a9a5bddbbc6ef251ad9b73f087517e14690746d75d8f3fdb101e83f
-Contract Address: 0x943B1E7Aef1c277e61b707567CcF1cbCF74B297A
-Block: 30574147
-Paid: 0.000005039903729364 ETH (5039556 gas * 0.001000069 gwei)
+✅  [Success] Hash: 0x94b51022a9c30149bb264b4660f11d4d82dc17c860b47e7dc9bb150d6bd57c55
+Contract Address: 0x45A8F00d8687CEb0A5D77a3412341829a135054E
+Block: 30574484
+Paid: 0.000005117890524032 ETH (5117563 gas * 0.001000064 gwei)
 
-✅ Sequence #1 on base-sepolia | Total Paid: 0.000005039903729364 ETH (5039556 gas * avg 0.001000069 gwei)
-                                                                                                                                                                                                                                                                                                               
+✅ Sequence #1 on base-sepolia | Total Paid: 0.000005117890524032 ETH (5117563 gas * avg 0.001000064 gwei)
+                                                                                                                                                                                                                                                                          
 
 ==========================
 
