@@ -1,3 +1,186 @@
+# 3 Sep. 2025 (V1.1.0)
+
+- Date: Wed September 03 10:00:00 AM CET 2025
+- Operator: 0xPilou
+- Location: Paris, France
+- PR: https://github.com/superfluid-org/sup-token/pull/40
+
+## Base Sepolia
+
+## Upgrade to V1.1.0 (TTE upgrade)
+
+### TTE Part I
+
+```shell
+LOCKER_BEACON_ADDRESS=0xf2880c6D68080393C1784f978417a96ab4f37c38 \
+STAKING_REWARD_CONTROLLER_ADDRESS=0x9FC0Bb109F3e733Bd84B30F8D89685b0304fC018 \
+SUP_ADDRESS=0xFd62b398DD8a233ad37156690631fb9515059d6A \
+PAUSE_FACTORY_LOCKER_CREATION=false \
+forge script script/upgrades/deploy-tte.s.sol:DeployTTE_PART_I --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --account TESTNET_DEPLOYER -vvv --broadcast --verify --etherscan-api-key $ETHERSCAN_API_KEY
+
+[⠊] Compiling...
+No files changed, compilation skipped
+Enter keystore password:
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION : -n 34311e2
+
+  DEPLOYING SPR V1.1 PART I CONTRACTS UPGRADE ..........
+
+
+  *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
+  |
+  | DEPLOYER                            : 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
+  | SUP_ADDRESS                         : 0xFd62b398DD8a233ad37156690631fb9515059d6A
+  | LOCKER_BEACON_ADDRESS               : 0xf2880c6D68080393C1784f978417a96ab4f37c38
+  | STAKING_REWARD_CONTROLLER_PROXY     : 0x9FC0Bb109F3e733Bd84B30F8D89685b0304fC018
+  | LOCKER_FACTORY_PAUSE_STATUS         : false
+  *------------------------------------------------------------------------------------------*
+
+  *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
+  |                                                                                          |
+  | FluidLockerFactory (Logic)      : deployed at 0x5938F2111292d7642c22dA49016dc5DF23159A61 |
+  | StakingRewardController (Logic) : deployed at 0x7978131e39557caf14083844136Fa3D2E1f7433a |
+  | Fontaine (Logic)                : deployed at 0xF37d281f3e02554C3Fee462d4e8C59d1f8FB1c92 |
+  *------------------------------------------------------------------------------------------*
+
+
+  *----------------------------------* FOLLOWUP INSTRUCTIONS *-------------------------------*
+  |                                                                                          |
+  | Request DAO Multisig to upgrade following contracts :                                    |
+  |     - FluidLockerFactory proxy                                                           |
+  |     - StakingRewardController proxy                                                      |
+  |     - Fontaine Beacon                                                                    |
+  |                                                                                          |
+  | Request DAO Multisig to create the `LP_DISTRIBUTION_POOL` and set Tax Allocation :       |
+  |     - call `StakingRewardController::setupLPDistributionPool`                            |
+  |     - call `StakingRewardController::setTaxAllocation`                                   |
+  |                                                                                          |
+  *------------------------------------------------------------------------------------------*
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 84532
+
+Estimated gas price: 0.001000154 gwei
+
+Estimated total gas used for script: 4483306
+
+Estimated amount required: 0.000004483996429124 ETH
+
+==========================
+
+##### base-sepolia
+✅  [Success] Hash: 0xe3de62ad8beb1b260afc5350164be0f9ecee7caaae7c671c54b6932cad41c29c
+Contract Address: 0x7978131e39557caf14083844136Fa3D2E1f7433a
+Block: 30573898
+Paid: 0.00000134769376443 ETH (1347590 gas * 0.001000077 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x36db5144d151c1ee2d3f2488a283f32fa06a38e035b211b1c8e126d06dbefc28
+Contract Address: 0xF37d281f3e02554C3Fee462d4e8C59d1f8FB1c92
+Block: 30573898
+Paid: 0.00000093564203889 ETH (935570 gas * 0.001000077 gwei)
+
+
+##### base-sepolia
+✅  [Success] Hash: 0x5c629634f54b76dced54cde89fb6ffbb56b3e8879a86ef19e754c4f4298c974f
+Contract Address: 0x5938F2111292d7642c22dA49016dc5DF23159A61
+Block: 30573898
+Paid: 0.000001165626746349 ETH (1165537 gas * 0.001000077 gwei)
+
+✅ Sequence #1 on base-sepolia | Total Paid: 0.000003448962549669 ETH (3448697 gas * avg 0.001000077 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+```
+
+### TTE Part II
+
+```shell
+PROGRAM_MANAGER_ADDRESS=0x71a1975A1009e48E0BF2f621B6835db5Ea1f7706 \
+STAKING_REWARD_CONTROLLER_ADDRESS=0x9FC0Bb109F3e733Bd84B30F8D89685b0304fC018 \
+SUP_ADDRESS=0xFd62b398DD8a233ad37156690631fb9515059d6A \
+FONTAINE_BEACON_ADDRESS=0xeBfA246A0BAd08A2A3ffB137ed75601AA41867dE \
+UNLOCK_STATUS=true \
+NONFUNGIBLE_POSITION_MANAGER_ADDRESS=0x27F971cb582BF9E50F397e4d29a5C7A34f11faA2 \
+ETH_SUP_POOL_ADDRESS=0x46aEd46BabdF0eb941160D32A859E24Df83758f8 \
+SWAP_ROUTER_ADDRESS=0x94cC0AaC535CCDB3C01d6787D6413C739ae12bc4 \
+forge script script/upgrades/deploy-tte.s.sol:DeployTTE_PART_II --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --account TESTNET_DEPLOYER -vvv --broadcast --verify --etherscan-api-key $ETHERSCAN_API_KEY
+[⠊] Compiling...
+No files changed, compilation skipped
+Enter keystore password:
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION : -n 34311e2
+
+  DEPLOYING SPR CONTRACTS UPGRADE ..........
+  
+  
+  *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
+  |                                                                                    
+  | DEPLOYER                            : 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
+  | SUP_ADDRESS                         : 0xFd62b398DD8a233ad37156690631fb9515059d6A
+  | PROGRAM_MANAGER_ADDRESS             : 0x71a1975A1009e48E0BF2f621B6835db5Ea1f7706
+  | STAKING_REWARD_CONTROLLER_ADDRESS   : 0x9FC0Bb109F3e733Bd84B30F8D89685b0304fC018
+  | FONTAINE_BEACON_ADDRESS             : 0xeBfA246A0BAd08A2A3ffB137ed75601AA41867dE
+  | IS_UNLOCK_AVAILABLE                 : true
+  | NONFUNGIBLE_POSITION_MANAGER_ADDRESS: 0x27F971cb582BF9E50F397e4d29a5C7A34f11faA2
+  | ETH_SUP_POOL_ADDRESS                : 0x46aEd46BabdF0eb941160D32A859E24Df83758f8
+  | SWAP_ROUTER_ADDRESS                 : 0x94cC0AaC535CCDB3C01d6787D6413C739ae12bc4
+  |                                                                                    
+  *------------------------------------------------------------------------------------------*
+  
+  *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
+  |                                                                                          |
+  | FluidLocker (Logic)             : deployed at 0x943B1E7Aef1c277e61b707567CcF1cbCF74B297A |
+  *------------------------------------------------------------------------------------------*
+  
+  
+  *----------------------------------* FOLLOWUP INSTRUCTIONS *-------------------------------*
+  |                                                                                          |
+  | Request DAO Multisig to upgrade following contract :                                     |
+  |     - FluidLocker Beacon                                                                 |
+  |                                                                                          |
+  *------------------------------------------------------------------------------------------*
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 84532
+
+Estimated gas price: 0.001000138 gwei
+
+Estimated total gas used for script: 6551422
+
+Estimated amount required: 0.000006552326096236 ETH
+
+==========================
+
+##### base-sepolia
+✅  [Success] Hash: 0xe6e288e17a9a5bddbbc6ef251ad9b73f087517e14690746d75d8f3fdb101e83f
+Contract Address: 0x943B1E7Aef1c277e61b707567CcF1cbCF74B297A
+Block: 30574147
+Paid: 0.000005039903729364 ETH (5039556 gas * 0.001000069 gwei)
+
+✅ Sequence #1 on base-sepolia | Total Paid: 0.000005039903729364 ETH (5039556 gas * avg 0.001000069 gwei)
+                                                                                                                                                                                                                                                                                                               
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+##
+```
+
+
 # 28 Aug. 2025 (V1.0.1)
 
 - Date: Thu August 28 10:00:00 AM CET 2025
