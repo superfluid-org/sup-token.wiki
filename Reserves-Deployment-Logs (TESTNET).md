@@ -1,3 +1,92 @@
+# 3 Oct. 2025 (V1.0.2)
+
+- Date: Wed October 03 10:00:00 AM CET 2025
+- Operator: 0xPilou
+- Location: Paris, France
+- PR: https://github.com/superfluid-org/sup-token/pull/43
+
+## Base Sepolia
+
+### Upgrade to V1.0.2 (Locker upgrade)
+
+```shell
+PROGRAM_MANAGER_ADDRESS=0x71a1975A1009e48E0BF2f621B6835db5Ea1f7706 \
+STAKING_REWARD_CONTROLLER_ADDRESS=0x9FC0Bb109F3e733Bd84B30F8D89685b0304fC018 \
+SUP_ADDRESS=0xFd62b398DD8a233ad37156690631fb9515059d6A \
+FONTAINE_BEACON_ADDRESS=0xeBfA246A0BAd08A2A3ffB137ed75601AA41867dE \
+UNLOCK_STATUS=false \
+NONFUNGIBLE_POSITION_MANAGER_ADDRESS=0x27F971cb582BF9E50F397e4d29a5C7A34f11faA2 \
+ETH_SUP_POOL_ADDRESS=0x0000000000000000000000000000000000000000 \
+SWAP_ROUTER_ADDRESS=0x94cC0AaC535CCDB3C01d6787D6413C739ae12bc4 \
+forge script script/upgrades/deploy-sip8.s.sol:DeploySIP8_PART_II --ffi --rpc-url $BASE_SEPOLIA_RPC_URL --account TESTNET_DEPLOYER -vvv --broadcast --verify --etherscan-api-key $ETHERSCAN_API_KEY
+[⠊] Compiling...
+No files changed, compilation skipped
+Enter keystore password:
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION : -n c50f4bf
+-n  (dirty)
+
+  DEPLOYING SIP-8 PART II - CONTRACTS UPGRADE ..........
+
+
+  *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
+  |
+  | DEPLOYER                            : 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
+  | SUP_ADDRESS                         : 0xFd62b398DD8a233ad37156690631fb9515059d6A
+  | PROGRAM_MANAGER_ADDRESS             : 0x71a1975A1009e48E0BF2f621B6835db5Ea1f7706
+  | STAKING_REWARD_CONTROLLER_ADDRESS   : 0x9FC0Bb109F3e733Bd84B30F8D89685b0304fC018
+  | FONTAINE_BEACON_ADDRESS             : 0xeBfA246A0BAd08A2A3ffB137ed75601AA41867dE
+  | IS_UNLOCK_AVAILABLE                 : false
+  | NONFUNGIBLE_POSITION_MANAGER_ADDRESS: 0x27F971cb582BF9E50F397e4d29a5C7A34f11faA2
+  | ETH_SUP_POOL_ADDRESS                : 0x0000000000000000000000000000000000000000
+  | SWAP_ROUTER_ADDRESS                 : 0x94cC0AaC535CCDB3C01d6787D6413C739ae12bc4
+  |
+  *------------------------------------------------------------------------------------------*
+
+  *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
+  |                                                                                          |
+  | FluidLocker (Logic)             : deployed at 0x2D1b9808B1e504fF3340A1D33f4862f1F772b996 |
+  *------------------------------------------------------------------------------------------*
+
+
+  *----------------------------------* FOLLOWUP INSTRUCTIONS *-------------------------------*
+  |                                                                                          |
+  | Request DAO Multisig to upgrade following contract :                                     |
+  |     - FluidLocker Beacon                                                                 |
+  |                                                                                          |
+  *------------------------------------------------------------------------------------------*
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 84532
+
+Estimated gas price: 0.001000268 gwei
+
+Estimated total gas used for script: 6792097
+
+Estimated amount required: 0.000006793917281996 ETH
+
+==========================
+
+##### base-sepolia
+✅  [Success] Hash: 0x59586ee61d0747b927f2561b43a5f93595cafbd63f6adc7e8c57d7a3f77d9304
+Contract Address: 0x2D1b9808B1e504fF3340A1D33f4862f1F772b996
+Block: 31863275
+Paid: 0.00000522539010846 ETH (5224690 gas * 0.001000134 gwei)
+
+✅ Sequence #1 on base-sepolia | Total Paid: 0.00000522539010846 ETH (5224690 gas * avg 0.001000134 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+##
+```
+
 # 3 Sep. 2025 (V1.1.0)
 
 - Date: Wed September 03 10:00:00 AM CET 2025
@@ -119,14 +208,14 @@ Enter keystore password:
 Script ran successfully.
 
 == Logs ==
-  GIT REVISION : -n 90ff2c6
+  GIT REVISION : -n 3dfe5de
 -n  (dirty)
 
   DEPLOYING SPR CONTRACTS UPGRADE ..........
-  
-  
+
+
   *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
-  |                                                                                    
+  |
   | DEPLOYER                            : 0x48CA32c738DC2Af6cE8bB33934fF1b59cF8B1831
   | SUP_ADDRESS                         : 0xFd62b398DD8a233ad37156690631fb9515059d6A
   | PROGRAM_MANAGER_ADDRESS             : 0x71a1975A1009e48E0BF2f621B6835db5Ea1f7706
@@ -136,15 +225,15 @@ Script ran successfully.
   | NONFUNGIBLE_POSITION_MANAGER_ADDRESS: 0x27F971cb582BF9E50F397e4d29a5C7A34f11faA2
   | ETH_SUP_POOL_ADDRESS                : 0x46aEd46BabdF0eb941160D32A859E24Df83758f8
   | SWAP_ROUTER_ADDRESS                 : 0x94cC0AaC535CCDB3C01d6787D6413C739ae12bc4
-  |                                                                                    
+  |
   *------------------------------------------------------------------------------------------*
-  
+
   *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
   |                                                                                          |
-  | FluidLocker (Logic)             : deployed at 0x504606ddA968E0DDBeE521F57494266841aA8a01 |
+  | FluidLocker (Logic)             : deployed at 0x32D0E6e7E3c9Aa7E7438dAFcA678C30D373471aF |
   *------------------------------------------------------------------------------------------*
-  
-  
+
+
   *----------------------------------* FOLLOWUP INSTRUCTIONS *-------------------------------*
   |                                                                                          |
   | Request DAO Multisig to upgrade following contract :                                     |
@@ -158,29 +247,27 @@ Script ran successfully.
 
 Chain 84532
 
-Estimated gas price: 0.00100014 gwei
+Estimated gas price: 0.001000248 gwei
 
-Estimated total gas used for script: 6652831
+Estimated total gas used for script: 6679472
 
-Estimated amount required: 0.00000665376239634 ETH
+Estimated amount required: 0.000006681128509056 ETH
 
 ==========================
 
 ##### base-sepolia
-✅  [Success] Hash: 0x57cc226056da0793ea2b4be858254f616c3abf200690b7fb08bda3bee3d148e0
-Contract Address: 0x504606ddA968E0DDBeE521F57494266841aA8a01
-Block: 30574792
-Paid: 0.000005117926346973 ETH (5117563 gas * 0.001000071 gwei)
+✅  [Success] Hash: 0xa535d411e7c73320f7b8011415d8c47871f01a3c7c4717104bdd9cb874082bcd
+Contract Address: 0x32D0E6e7E3c9Aa7E7438dAFcA678C30D373471aF
+Block: 31078072
+Paid: 0.000005138693118944 ETH (5138056 gas * 0.001000124 gwei)
 
-✅ Sequence #1 on base-sepolia | Total Paid: 0.000005117926346973 ETH (5117563 gas * avg 0.001000071 gwei)
-                                                                                                                                                                                                                                                                          
+✅ Sequence #1 on base-sepolia | Total Paid: 0.000005138693118944 ETH (5138056 gas * avg 0.001000124 gwei)
+
 
 ==========================
 
 ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
-##
 ```
-
 
 # 28 Aug. 2025 (V1.0.1)
 
