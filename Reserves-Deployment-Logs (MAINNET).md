@@ -1,3 +1,103 @@
+# 7 Oct. 2025 (V1.0.2) - SIP-8
+
+- Date: Thu October 07 10:00:00 AM CET 2025
+- Operator: 0xPilou
+- Location: Paris, France
+- PR: https://github.com/superfluid-org/sup-token/pull/43
+
+## Base Mainnet
+
+```shell
+LOCKER_BEACON_ADDRESS=0x664161f0974F5B17FB1fD3FDcE5D1679E829176c \
+STAKING_REWARD_CONTROLLER_ADDRESS=0xb19Ae25A98d352B36CED60F93db926247535048b \
+SUP_ADDRESS=0xa69f80524381275A7fFdb3AE01c54150644c8792 \
+PAUSE_FACTORY_LOCKER_CREATION=false \
+forge script script/upgrades/deploy-sip8.s.sol:DeploySIP8_PART_I --ffi --rpc-url $BASE_MAINNET_RPC_URL --account SUP_DEPLOYER -vvv --broadcast --verify --etherscan-api-key $ETHERSCAN_API_KEY
+[⠊] Compiling...
+No files changed, compilation skipped
+Enter keystore password:
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION : -n a203528
+-n  (dirty)
+
+  DEPLOYING SIP-8 PART I - CONTRACTS UPGRADE ..........
+
+
+  *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
+  |
+  | DEPLOYER                            : 0x011E5Ee334F9af11c631B362f1E0cbab4E15642a
+  | SUP_ADDRESS                         : 0xa69f80524381275A7fFdb3AE01c54150644c8792
+  | LOCKER_BEACON_ADDRESS               : 0x664161f0974F5B17FB1fD3FDcE5D1679E829176c
+  | STAKING_REWARD_CONTROLLER_PROXY     : 0xb19Ae25A98d352B36CED60F93db926247535048b
+  | LOCKER_FACTORY_PAUSE_STATUS         : false
+  *------------------------------------------------------------------------------------------*
+
+  *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
+  |                                                                                          |
+  | FluidLockerFactory (Logic)      : deployed at 0x2189E75cAf2785B9324a15C6df4608716598C055 |
+  | StakingRewardController (Logic) : deployed at 0x85cC7AAB67037D573dE713E0122Ee22C195C9212 |
+  | Fontaine (Logic)                : deployed at 0x45FF512Cd98963C8fB5302E53227BC8b21448B3c |
+  *------------------------------------------------------------------------------------------*
+
+
+  *----------------------------------* FOLLOWUP INSTRUCTIONS *-------------------------------*
+  |                                                                                          |
+  | Request DAO Multisig to upgrade following contracts :                                    |
+  |     - FluidLockerFactory proxy                                                           |
+  |     - StakingRewardController proxy                                                      |
+  |     - Fontaine Beacon                                                                    |
+  |                                                                                          |
+  | Request DAO Multisig to create the `LP_DISTRIBUTION_POOL` and set Tax Allocation :       |
+  |     - call `StakingRewardController::setupLPDistributionPool`                            |
+  |     - call `StakingRewardController::setTaxAllocation`                                   |
+  |                                                                                          |
+  *------------------------------------------------------------------------------------------*
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 8453
+
+Estimated gas price: 0.009162234 gwei
+
+Estimated total gas used for script: 4336590
+
+Estimated amount required: 0.00003973285234206 ETH
+
+==========================
+
+##### base
+✅  [Success] Hash: 0x989fc8200a4ae2fc8ca81c8f78e923e1443946c339a3f7a7e58afef1eb079116
+Contract Address: 0x2189E75cAf2785B9324a15C6df4608716598C055
+Block: 36520240
+Paid: 0.000005352812675535 ETH (1052691 gas * 0.005084885 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x99c89c2d42092a2fb6fdfc5dba287caa0e3dce784fbfeb4ebc9762532dd71e1d
+Contract Address: 0x45FF512Cd98963C8fB5302E53227BC8b21448B3c
+Block: 36520240
+Paid: 0.00000475726585945 ETH (935570 gas * 0.005084885 gwei)
+
+
+##### base
+✅  [Success] Hash: 0x89cc1d7387289046bf679db9320322d13dd96a115a80abd9cb9184d2783f7c83
+Contract Address: 0x85cC7AAB67037D573dE713E0122Ee22C195C9212
+Block: 36520240
+Paid: 0.00000685227915853 ETH (1347578 gas * 0.005084885 gwei)
+
+✅ Sequence #1 on base | Total Paid: 0.000016962357693515 ETH (3335839 gas * avg 0.005084885 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+##
+```
+
 # 28 Aug. 2025 (V1.0.1)
 
 - Date: Thu August 28 10:00:00 AM CET 2025
@@ -27,10 +127,10 @@ Script ran successfully.
   GIT REVISION : -n 32e672a
 
   DEPLOYING SPR CONTRACTS UPGRADE ..........
-  
-  
+
+
   *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
-  |                                                                                    
+  |
   | DEPLOYER                            : 0x011E5Ee334F9af11c631B362f1E0cbab4E15642a
   | SUP_ADDRESS                         : 0xa69f80524381275A7fFdb3AE01c54150644c8792
   | TAX_DISTRIBUTION_POOL_ADDRESS       : 0xF0f494f4BD2C3A6bF8b49E6f798875301d944C0A
@@ -39,7 +139,7 @@ Script ran successfully.
   | FONTAINE_BEACON_ADDRESS             : 0xA26FbA47Da24F7DF11b3E4CF60Dcf7D1691Ae47d
   | IS_UNLOCK_AVAILABLE                 : false
   *------------------------------------------------------------------------------------------*
-  
+
   *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
   |                                                                                          |
   | FluidLocker (Logic)             : deployed at 0x04A7D7485da244EDd5f99c821FBF0DBbE2abBC37 |
@@ -66,7 +166,7 @@ Block: 34789678
 Paid: 0.000011821147416144 ETH (3170844 gas * 0.003728076 gwei)
 
 ✅ Sequence #1 on base | Total Paid: 0.000011821147416144 ETH (3170844 gas * avg 0.003728076 gwei)
-                                                                                                                                                                                                                                                                                                    
+
 
 ==========================
 
