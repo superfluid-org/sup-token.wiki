@@ -7,6 +7,8 @@
 
 ## Base Mainnet
 
+### PART I :
+
 ```shell
 LOCKER_BEACON_ADDRESS=0x664161f0974F5B17FB1fD3FDcE5D1679E829176c \
 STAKING_REWARD_CONTROLLER_ADDRESS=0xb19Ae25A98d352B36CED60F93db926247535048b \
@@ -90,6 +92,85 @@ Block: 36520240
 Paid: 0.00000685227915853 ETH (1347578 gas * 0.005084885 gwei)
 
 ✅ Sequence #1 on base | Total Paid: 0.000016962357693515 ETH (3335839 gas * avg 0.005084885 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+##
+```
+
+### PART II :
+
+```shell
+PROGRAM_MANAGER_ADDRESS=0x1e32cf099992E9D3b17eDdDFFfeb2D07AED95C6a \
+STAKING_REWARD_CONTROLLER_ADDRESS=0xb19Ae25A98d352B36CED60F93db926247535048b \
+SUP_ADDRESS=0xa69f80524381275A7fFdb3AE01c54150644c8792 \
+FONTAINE_BEACON_ADDRESS=0xA26FbA47Da24F7DF11b3E4CF60Dcf7D1691Ae47d \
+UNLOCK_STATUS=false \
+NONFUNGIBLE_POSITION_MANAGER_ADDRESS=0x03a520b32C04BF3bEEf7BEb72E919cf822Ed34f1 \
+ETH_SUP_POOL_ADDRESS=0x0000000000000000000000000000000000000000 \
+SWAP_ROUTER_ADDRESS=0x2626664c2603336E57B271c5C0b26F421741e481 \
+forge script script/upgrades/deploy-sip8.s.sol:DeploySIP8_PART_II --ffi --rpc-url $BASE_MAINNET_RPC_URL --account SUP_DEPLOYER --via-ir -vvv --broadcast --verify --etherscan-api-key $ETHERSCAN_API_KEY
+[⠊] Compiling...
+No files changed, compilation skipped
+Enter keystore password:
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION : -n 9783c1c
+
+  DEPLOYING SIP-8 PART II - CONTRACTS UPGRADE ..........
+
+
+  *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
+  |
+  | DEPLOYER                            : 0x011E5Ee334F9af11c631B362f1E0cbab4E15642a
+  | SUP_ADDRESS                         : 0xa69f80524381275A7fFdb3AE01c54150644c8792
+  | PROGRAM_MANAGER_ADDRESS             : 0x1e32cf099992E9D3b17eDdDFFfeb2D07AED95C6a
+  | STAKING_REWARD_CONTROLLER_ADDRESS   : 0xb19Ae25A98d352B36CED60F93db926247535048b
+  | FONTAINE_BEACON_ADDRESS             : 0xA26FbA47Da24F7DF11b3E4CF60Dcf7D1691Ae47d
+  | IS_UNLOCK_AVAILABLE                 : false
+  | NONFUNGIBLE_POSITION_MANAGER_ADDRESS: 0x03a520b32C04BF3bEEf7BEb72E919cf822Ed34f1
+  | ETH_SUP_POOL_ADDRESS                : 0x0000000000000000000000000000000000000000
+  | SWAP_ROUTER_ADDRESS                 : 0x2626664c2603336E57B271c5C0b26F421741e481
+  |
+  *------------------------------------------------------------------------------------------*
+
+  *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
+  |                                                                                          |
+  | FluidLocker (Logic)             : deployed at 0x3d90AC730a9aeF5085B01B72eDb90cb7cA182E55 |
+  *------------------------------------------------------------------------------------------*
+
+
+  *----------------------------------* FOLLOWUP INSTRUCTIONS *-------------------------------*
+  |                                                                                          |
+  | Request DAO Multisig to upgrade following contract :                                     |
+  |     - FluidLocker Beacon                                                                 |
+  |                                                                                          |
+  *------------------------------------------------------------------------------------------*
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 8453
+
+Estimated gas price: 0.010905306 gwei
+
+Estimated total gas used for script: 6209915
+
+Estimated amount required: 0.00006772102330899 ETH
+
+==========================
+
+##### base
+✅  [Success] Hash: 0xb9f7134c0ddd64dd17019ed11f61e445316470b5d8a140532c546cf3c9b2a810
+Contract Address: 0x3d90AC730a9aeF5085B01B72eDb90cb7cA182E55
+Block: 36568539
+Paid: 0.000028022883341472 ETH (4776858 gas * 0.005866384 gwei)
+
+✅ Sequence #1 on base | Total Paid: 0.000028022883341472 ETH (4776858 gas * avg 0.005866384 gwei)
 
 
 ==========================
