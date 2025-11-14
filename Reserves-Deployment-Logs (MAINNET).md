@@ -1,3 +1,55 @@
+# 13 Nov. 2025 (V1.0.3) - FluidLockerFactory fix
+
+- Date: Thu November 13 10:00:00 AM CET 2025
+- Operator: 0xPilou
+- Location: Paris, France
+- PR: https://github.com/superfluid-org/sup-token/pull/45
+
+## Base Mainnet
+
+```shell
+LOCKER_BEACON_ADDRESS=0x664161f0974F5B17FB1fD3FDcE5D1679E829176c \
+LOCKER_BEACON_ADDRESS=0x664161f0974F5B17FB1fD3FDcE5D1679E829176c \247535048b \
+STAKING_REWARD_CONTROLLER_ADDRESS=0xb19Ae25A98d352B36CED60F93db926247535048b \rImplementation --ffi --account SUP_DEPLOYER --rpc-url $BASE_MAINNET_RPC_URL forge script script/upgrades/deploy-factory-impl.s.sol:DeployFluidLockerFactoyrImplementation --ffi --account SUP_DEPLOYER --rpc-url $BASE_MAINNET_RPC_URL --broadcast --verify -vvv --etherscan-api-key $ETHERSCAN_API_KEY
+Enter keystore password:
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION : -n 289bc03
+
+  LOCKER_BEACON_ADDRESS=0x664161f0974F5B17FB1fD3FDcE5D1679E829176c
+  STAKING_REWARD_CONTROLLER_ADDRESS 0xb19Ae25A98d352B36CED60F93db926247535048b
+  FluidLockerFactory implementation deployed at:  0xB5483D44a98cC48FC9261ec71A0574114390676A
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 8453
+
+Estimated gas price: 0.01090188 gwei
+
+Estimated total gas used for script: 1461950
+
+Estimated amount required: 0.000015938003466 ETH
+
+==========================
+
+##### base
+✅  [Success] Hash: 0x52292015cc76c7b2c741d7e62f7461b0e9dcf2f0ccf7a8edc413fd35cf8ec8dc
+Contract Address: 0xB5483D44a98cC48FC9261ec71A0574114390676A
+Block: 38124473
+Paid: 0.000006558533064 ETH (1124577 gas * 0.005832 gwei)
+
+✅ Sequence #1 on base | Total Paid: 0.000006558533064 ETH (1124577 gas * avg 0.005832 gwei)
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+##
+```
+
 # 7 Oct. 2025 (V1.0.2) - SIP-8
 
 - Date: Thu October 07 10:00:00 AM CET 2025
