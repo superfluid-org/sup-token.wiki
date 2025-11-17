@@ -1,3 +1,89 @@
+# 17 Nov. 2025 (V1.1) - TTE
+
+- Date: Mon November 17 11:30:00 AM CET 2025
+- Operator: 0xPilou
+- Location: Paris, France
+
+## Base Mainnet
+
+```shell
+PROGRAM_MANAGER_ADDRESS=0x1e32cf099992E9D3b17eDdDFFfeb2D07AED95C6a \
+STAKING_REWARD_CONTROLLER_ADDRESS=0xb19Ae25A98d352B36CED60F93db926247535048b \
+SUP_ADDRESS=0xa69f80524381275A7fFdb3AE01c54150644c8792 \
+FONTAINE_BEACON_ADDRESS=0xA26FbA47Da24F7DF11b3E4CF60Dcf7D1691Ae47d \
+UNLOCK_STATUS=true \
+NONFUNGIBLE_POSITION_MANAGER_ADDRESS=0x03a520b32C04BF3bEEf7BEb72E919cf822Ed34f1 \
+ETH_SUP_POOL_ADDRESS=0xBa154BEAa14172fF9384B82499732c669527d85D \
+SWAP_ROUTER_ADDRESS=0x2626664c2603336E57B271c5C0b26F421741e481 \
+DAO_TREASURY_ADDRESS=0xac808840f02c47C05507f48165d2222FF28EF4e1 \
+forge script script/upgrades/deploy-tte.s.sol:DeployTTE_PART_II --ffi --via-ir --rpc-url $BASE_MAINNET_RPC_URL --account SUP_DEPLOYER -vvv --broadcast --verify --etherscan-api-key $ETHERSCAN_API_KEY
+[⠊] Compiling...
+No files changed, compilation skipped
+Enter keystore password:
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION : -n 63535a5
+
+  DEPLOYING SPR CONTRACTS UPGRADE ..........
+  
+  
+  *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
+  |                                                                                    
+  | DEPLOYER                            : 0x011E5Ee334F9af11c631B362f1E0cbab4E15642a
+  | SUP_ADDRESS                         : 0xa69f80524381275A7fFdb3AE01c54150644c8792
+  | PROGRAM_MANAGER_ADDRESS             : 0x1e32cf099992E9D3b17eDdDFFfeb2D07AED95C6a
+  | STAKING_REWARD_CONTROLLER_ADDRESS   : 0xb19Ae25A98d352B36CED60F93db926247535048b
+  | FONTAINE_BEACON_ADDRESS             : 0xA26FbA47Da24F7DF11b3E4CF60Dcf7D1691Ae47d
+  | IS_UNLOCK_AVAILABLE                 : true
+  | NONFUNGIBLE_POSITION_MANAGER_ADDRESS: 0x03a520b32C04BF3bEEf7BEb72E919cf822Ed34f1
+  | ETH_SUP_POOL_ADDRESS                : 0xBa154BEAa14172fF9384B82499732c669527d85D
+  | SWAP_ROUTER_ADDRESS                 : 0x2626664c2603336E57B271c5C0b26F421741e481
+  |                                                                                    
+  *------------------------------------------------------------------------------------------*
+  
+  *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
+  |                                                                                          |
+  | FluidLocker (Logic)             : deployed at 0x248858339eFeFF9482e59da36225F3622fE68B62 |
+  *------------------------------------------------------------------------------------------*
+  
+  
+  *----------------------------------* FOLLOWUP INSTRUCTIONS *-------------------------------*
+  |                                                                                          |
+  | Request DAO Multisig to upgrade following contract :                                     |
+  |     - FluidLocker Beacon                                                                 |
+  |                                                                                          |
+  *------------------------------------------------------------------------------------------*
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 8453
+
+Estimated gas price: 0.001220074 gwei
+
+Estimated total gas used for script: 6269673
+
+Estimated amount required: 0.000007649465015802 ETH
+
+==========================
+
+##### base
+✅  [Success] Hash: 0xf1f4a5ba6f95f7fb538fb7009ecb3c10d442c0a323309c04f0ae03214a7cb489
+Contract Address: 0x248858339eFeFF9482e59da36225F3622fE68B62
+Block: 38293051
+Paid: 0.0000040817987851 ETH (4822826 gas * 0.00084635 gwei)
+
+✅ Sequence #1 on base | Total Paid: 0.0000040817987851 ETH (4822826 gas * avg 0.00084635 gwei)
+                                                                                                                                                                                                                                                                                                       
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+##
+```
+
 # 13 Nov. 2025 (V1.0.3) - FluidLockerFactory fix
 
 - Date: Thu November 13 10:00:00 AM CET 2025
