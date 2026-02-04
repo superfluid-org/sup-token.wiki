@@ -1,3 +1,75 @@
+# 4 Feb. 2026 (V1.1.1) - Added helper view functions
+
+- Date: Thu February 04 10:00:00 AM CET 2026
+- Operator: 0xPilou
+- Location: Paris, France
+- PR: https://github.com/superfluid-org/sup-token/pull/49
+
+## Base Mainnet 
+
+```shell
+forge script script/upgrades/deploy-locker-upgrade.s.sol:DeployLockerUpgrade --ffi --via-ir --rpc-url $BASE_MAINNET_RPC_URL --account SUP_DEPLOYER --broadcast --verify 
+[⠊] Compiling...
+No files changed, compilation skipped
+Enter keystore password:
+Script ran successfully.
+
+== Logs ==
+  GIT REVISION : -n 1019e6d
+
+  DEPLOYING NEW `FluidLocker` IMPLEMENTATION CONTRACT ..........
+  
+  
+  *----------------------------------* DEPLOYMENT SETTINGS *---------------------------------*
+  |                                                                                    
+  | DEPLOYER                                : 0x011E5Ee334F9af11c631B362f1E0cbab4E15642a
+  | SUP_ADDRESS                             : 0xa69f80524381275A7fFdb3AE01c54150644c8792
+  | PROGRAM_MANAGER_ADDRESS                 : 0x1e32cf099992E9D3b17eDdDFFfeb2D07AED95C6a
+  | STAKING_REWARD_CONTROLLER_ADDRESS       : 0xb19Ae25A98d352B36CED60F93db926247535048b
+  | FONTAINE_BEACON_ADDRESS                 : 0xA26FbA47Da24F7DF11b3E4CF60Dcf7D1691Ae47d
+  | IS_UNLOCK_AVAILABLE                     : true
+  | DAO_TREASURY_ADDRESS                    : 0xac808840f02c47C05507f48165d2222FF28EF4e1
+  | NONFUNGIBLE_POSITION_MANAGER_ADDRESS    : 0x03a520b32C04BF3bEEf7BEb72E919cf822Ed34f1
+  | ETH_SUP_POOL_ADDRESS                    : 0xBa154BEAa14172fF9384B82499732c669527d85D
+  | SWAP_ROUTER_ADDRESS                     : 0x2626664c2603336E57B271c5C0b26F421741e481
+  |                                                                                    
+  *------------------------------------------------------------------------------------------*
+  
+  *----------------------------------* DEPLOYMENT SUMMARY *----------------------------------*
+  |                                                                                          |
+  | FluidLocker (Logic)             : deployed at 0x8D1e99Ed5b9056bAdf8fce00C9cD2313C2e88FF1 |
+  *------------------------------------------------------------------------------------------*
+  
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 8453
+
+Estimated gas price: 0.005775991 gwei
+
+Estimated total gas used for script: 6985382
+
+Estimated amount required: 0.000040347503563562 ETH
+
+==========================
+
+##### base
+✅  [Success] Hash: 0xc02813f136c6db7f627fa5a0c8945fec2b556f9e6f0b43de118d00120f4ee923
+Contract Address: 0x8D1e99Ed5b9056bAdf8fce00C9cD2313C2e88FF1
+Block: 41702145
+Paid: 0.000015496200146448 ETH (5373371 gas * 0.002883888 gwei)
+
+✅ Sequence #1 on base | Total Paid: 0.000015496200146448 ETH (5373371 gas * avg 0.002883888 gwei)
+                                                                                                                                                                                                                                                                                                       
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+##
+```
+
 # 17 Nov. 2025 (V1.1) - TTE
 
 - Date: Mon November 17 11:30:00 AM CET 2025
